@@ -41,7 +41,7 @@ written.
 - A new script must be added to `index.html` and to `FILES` in `sw.js` (the offline cache).
 - Run `node --check` on every script you change.
 - Run the `tools/sim` script for the area you touched: `node tools/sim/<script> <repo path> ...`
-  (the table in `CLAUDE.md` lists them). For example `production.js` after changing units.
+  (the table in `tools/sim/README.md` lists them). For example `production.js` after changing units.
 - To try the game, open `index.html` in a browser (from a file it never reports to Supabase), or run
   `python3 -m http.server` in the repository folder.
 - If you host a copy on a website (such as GitHub Pages on your fork), test matches may be reported to
