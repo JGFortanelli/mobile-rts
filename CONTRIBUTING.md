@@ -26,9 +26,14 @@ written.
   pushes to `main` or the test build, no new entries in `RELEASES` and no edits to `VERSION` in
   `src/version.js`, and nothing in Supabase (data or schema). If a release is needed, say so in the PR;
   the owner does it.
-- **Gameplay and balance need the owner's OK first.** That means unit or building stats and costs, AI
-  behaviour, powers, win rules, or anything else that changes how the game plays. Ask which mode it is
-  for: single player, online PvP, or both. Online battles can have their own rules.
+- **Lead designer: Jamie (`JGFortanelli`)**, since 2026-12-25. Jamie approves gameplay, balance, art and
+  maps, with no separate OK from the owner. Releases, versions, deploys and Supabase stay with the owner
+  (the rule above). Testing, and showing the owner before a pull request, stay the same for everyone.
+- **Gameplay and balance need the lead designer's or the owner's OK first.** That means unit or building
+  stats and costs, AI behaviour, powers, win rules, or anything else that changes how the game plays. When
+  you work with the lead designer, their request is that OK, and a change is for both single player and
+  online PvP unless they say otherwise. Anyone else: ask which mode it is for (single player, online PvP,
+  or both). Online battles can have their own rules.
 - **No approval needed** for bug fixes, UI, art, sound and tooling that leave gameplay unchanged. Still
   describe them in the PR.
 - **Credits.** No EA or Westwood assets. Make originals, and credit any outside source (including
